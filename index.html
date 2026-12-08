@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+  <meta name="theme-color" content="#10170f">
+  <title>ROACHFUN – Cockroach Run</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body>
+  <main class="app">
+    <header class="topbar">
+      <div class="brand"><span class="bug">🪳</span><div><b>ROACHFUN</b><small>COCKROACH RUN</small></div></div>
+      <div class="wallet"><span>🪙</span><b id="coinTotal">0</b></div>
+    </header>
+
+    <section class="hero">
+      <div class="eyebrow">SOLANA MEME COMMUNITY ARCADE</div>
+      <h1>RUN, ROACH,<br><em>RUN!</em></h1>
+      <p>Jump over trouble. Grab the ROACH coins.</p>
+    </section>
+
+    <section class="game-wrap">
+      <div class="hud">
+        <div><small>SCORE</small><b id="score">0</b></div>
+        <div><small>BEST</small><b id="best">0</b></div>
+        <div><small>RUN COINS</small><b id="runCoins">0</b></div>
+      </div>
+      <canvas id="game" width="900" height="420" aria-label="ROACHFUN runner game"></canvas>
+      <div id="overlay" class="overlay">
+        <div class="roach-big">🪳</div>
+        <h2>READY TO ROACH?</h2>
+        <p>Tap, click or press SPACE to jump</p>
+        <button id="startBtn">START RUN</button>
+      </div>
+      <div class="game-foot"><span>SPACE / TAP TO JUMP</span><span>AVOID THE CRATES</span></div>
+    </section>
+
+    <div class="actions">
+      <button id="jumpBtn" class="jump">⬆ JUMP</button>
+      <button id="leaderBtn" class="secondary">🏆 LEADERBOARD</button>
+    </div>
+
+    <section id="leaderPanel" class="leader-panel hidden">
+      <div class="panel-head"><h3>🏆 TOP ROACHES</h3><button id="closeLeader" aria-label="Close">✕</button></div>
+      <ol id="leaderList"><li>Play a run to join the board.</li></ol>
+    </section>
+
+    <footer>FOR FUN ONLY · GAME POINTS ARE NOT $ROACH TOKENS</footer>
+    <div id="toast" role="status"></div>
+  </main>
+  <script src="/game.js"></script>
+</body>
+</html>
